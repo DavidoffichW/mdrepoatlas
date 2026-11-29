@@ -21,7 +21,9 @@
 - Securely open root and nested `.gitignore` files and bound their per-file and cumulative parsing size
 - Prevent an output file inside the source tree from ingesting itself
 
-## [0.1.2] - 2025-09-19
+## [0.1.2] - 2026-03-03
+
+Published on [PyPI](https://pypi.org/project/mdrepoatlas/0.1.2/).
 
 ### Changed
 - Hardened package metadata and classifiers
